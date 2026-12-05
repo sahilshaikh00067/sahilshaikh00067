@@ -11,10 +11,10 @@
         Full-stack software developer focused on turning business ideas into fast, reliable, and responsive web applications using <b>Python, Django, React, JavaScript, and MySQL</b>.
       </p>
       <p>
-        <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-090D16?style=for-the-badge&logo=vercel&logoColor=FBBF24" /></a>
-        <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+        <a href="https://sahilskh.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-090D16?style=for-the-badge&logo=vercel&logoColor=FBBF24" /></a>
+        <a href="https://www.linkedin.com/in/md-sahil-01a126389/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
         <a href="https://github.com/sahilshaikh00067"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=10B981" /></a>
-        <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/HIRE_ME-B45309?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+        <a href="mailto:shaikhsahil03801@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-B45309?style=for-the-badge&logo=gmail&logoColor=white" /></a>
       </p>
     </td>
     <td width="36%" valign="middle" align="center">
